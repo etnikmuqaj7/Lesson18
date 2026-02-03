@@ -1,0 +1,50 @@
+body{
+    
+    perspective: 500px;
+
+}
+
+#treansforms2{
+    margin-left: 300px;
+    margin-top: 150px;
+    width: 200px;
+    height: 200px;
+    border-radius: 5px;
+    background-color: #00014e;
+    padding: 10px;
+    color: white;
+
+    /* transform: translate(-120px,-80px); */
+
+
+    transform: rotate(360deg);
+
+    /* transform: scale(2,2); */
+
+    /* transform: scaleX(3); */
+
+    /* transform: scaleY(1.5); */
+
+    /* transform: skewX(-20deg); */
+
+    transform: skewY(-40deg);
+
+}
+
+#treansforms3{
+    margin-left: 300px;
+    margin-top: 150px;
+    width: 200px;
+    height: 200px;
+    border-radius: 5px;
+    background-color: #00014e;
+    padding: 10px;
+    color: white;
+
+    transform: rotateX(360deg);
+
+    transform: rotateY(360deg);
+
+    transform: rotateZ(50deg);
+
+}
